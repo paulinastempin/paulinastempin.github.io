@@ -1,15 +1,7 @@
 <!doctype html>
 <html lang="{{ site.lang | default: "en-US" }}">
     <head>
-        <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-M3M5EXND8H"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'G-M3M5EXND8H');
-</script>
         <meta charset="UTF-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -91,5 +83,6 @@
         </section>
         <!--{% include template/footer.html %}-->
         
+        {% include cookie-consent.html %}
     </body>
 </html>
