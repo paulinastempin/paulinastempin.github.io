@@ -9,4 +9,4 @@ nav_order: 2
   <strong>🚧 This page is under construction.</strong> More descriptions, figures and materials will be added soon.
 </div>
 
-# Research: fractional mechanics and scale effects
+## Research: Scale effect and space-fractional continuum mechanics
