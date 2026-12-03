@@ -9,6 +9,12 @@
 #######
 # SITE SETTINGS
 #
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+lang: en
+
 title: Paulina Stempin
 logo: /assets/img/logo.png
 description: "Assistant Professor at Poznan University of Technology"
@@ -16,6 +22,14 @@ year: 2025
 author: Dr. Eng. Paulina Stempin
 # add search box to navbar, true/false
 search: false
+
+image: /assets/img/paulina-stempin.jpg
+social:
+  name: Paulina Stempin
+  links:
+    - https://orcid.org/0000-0002-1115-3235
+    - https://scholar.google.com/citations?user=2QdKMR8AAAAJ
+    - https://www.linkedin.com/in/paulinastempin/
 
 ##########
 # URL VARIABLES [optional!]
@@ -60,18 +74,3 @@ defaults:
 
 # ignore stuff
 exclude: [docs/, Rakefile, README.md, LICENSE]
-
-#poprawki 
-plugins:
-  - jekyll-seo-tag
-  - jekyll-sitemap
-
-lang: en
-description: "Assistant Professor at Poznan University of Technology. Research on space-fractional continuum mechanics, non-local models and scale effects in nano- and micro-structures."
-image: /assets/img/paulina-stempin.jpg
-social:
-  name: Paulina Stempin
-  links:
-    - https://orcid.org/0000-0002-1115-3235
-    - https://scholar.google.com/citations?user=2QdKMR8AAAAJ
-    - https://www.linkedin.com/in/paulinastempin/
