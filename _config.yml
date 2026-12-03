@@ -16,9 +16,8 @@ plugins:
 lang: en
 
 title: Paulina Stempin
-logo: /assets/img/logo.png
 description: "Assistant Professor at Poznan University of Technology"
-year: 2025
+year: 2026
 author: Dr. Eng. Paulina Stempin
 # add search box to navbar, true/false
 search: false
