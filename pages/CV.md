@@ -12,11 +12,11 @@ nav_order: 1
 
 *  2024/11/01 to present <br />
   **Assistant Professor** in the group of research and teaching staff <br />
-Institute of Structural Analysis, Faculty of Civil Engineering and Transport, Poznan University of Technology, Poland 
+Institute of Structural Analysis, Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland 
 
 *  2021/11/01 to 2024/10/31 <br />
   **Research Assistant** in the group of research and teaching staff <br />
-Institute of Structural Analysis, Faculty of Civil Engineering and Transport, Poznan University of Technology, Poland
+Institute of Structural Analysis, Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
 
 ## EDUCATION
 
@@ -223,37 +223,37 @@ Courses: Computational Mechanics, Computer aided design, Numerical methods, Theo
 
 * _Supervision_ of 2 bachelor’s theses and 1 master's thesis in Civil Engineering, specialization in Structural Engineering
 
-* **[_Theory of structures_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&kod=S1Bud1%3ETK&lang=en), Project** – 30-hour project component of a 3-ECTS course (lectury + project) in Polish, 1 group for first-cycle studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
+* **[_Theory of structures_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&kod=S1Bud1%3ETK&lang=en), Project** – 30-hour project component of a 3-ECTS course (lecture + project) in Polish, 1 group for first-cycle studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
 
-* **[_Numerical methods_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&prz_kod=S1Bud1%3EMO&callback=g_faa662d9&lang=en), Laboratory** – 30-hour laboratory component of a 3-ECTS course (lectury + laboratory) in Polish, 2 groups for first-cycle studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
+* **[_Numerical methods_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&prz_kod=S1Bud1%3EMO&callback=g_faa662d9&lang=en), Laboratory** – 30-hour laboratory component of a 3-ECTS course (lecture + laboratory) in Polish, 2 groups for first-cycle studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
 
 #### AY 2025/2026 (275 teaching hours)
-* **[_Computational Mechanics_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&prz_kod=S2Bud1-KB%3EMK&callback=g_9a0c80f0&lang=en), Laboratory** – 30-hour laboratory component of a 3-ECTS course (lectury + laboratory) in Polish, 2 group for second-cycle (full-time) studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
+* **[_Computational Mechanics_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&prz_kod=S2Bud1-KB%3EMK&callback=g_9a0c80f0&lang=en), Laboratory** – 30-hour laboratory component of a 3-ECTS course (lecture + laboratory) in Polish, 2 groups for second-cycle (full-time) studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
 
-* **[_Computer aided design_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&prz_kod=S1Bud1%3EKWP&callback=g_e187be04&lang=en), Laboratory** – 30-hour laboratory component of a 4-ECTS course (lecture + laboratory) in Polish, 1 groups for first-cycle (full-time) studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
+* **[_Computer aided design_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&prz_kod=S1Bud1%3EKWP&callback=g_e187be04&lang=en), Laboratory** – 30-hour laboratory component of a 4-ECTS course (lecture + laboratory) in Polish, 1 group for first-cycle (full-time) studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
 
 * _Supervision_ of 3 bachelor’s theses in Civil Engineering, specialization in Structural Engineering
 
-* **[_Theory of structures_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&kod=S1Bud1%3ETK&lang=en), Project** – 30-hour project component of a 3-ECTS course (lectury + project) in Polish, 1 group for first-cycle studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
+* **[_Theory of structures_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&kod=S1Bud1%3ETK&lang=en), Project** – 30-hour project component of a 3-ECTS course (lecture + project) in Polish, 1 group for first-cycle studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
 
-* **[_Numerical methods_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&prz_kod=S1Bud1%3EMO&callback=g_faa662d9&lang=en), Laboratory** – 30-hour laboratory component of a 3-ECTS course (lectury + laboratory) in Polish, 2 groups for first-cycle studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
+* **[_Numerical methods_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&prz_kod=S1Bud1%3EMO&callback=g_faa662d9&lang=en), Laboratory** – 30-hour laboratory component of a 3-ECTS course (lecture + laboratory) in Polish, 2 groups for first-cycle studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
 
 * **[_Engineering graphics and CAD_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&kod=S1Bud1%3EGICAD1&lang=en), Project** – 10-hour project component of a 3-ECTS course (classes + project) in Polish, 3 group for first-cycle (full-time) studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
 
-* **[_Engineering graphics and CAD_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&kod=N1Bud1%3EGICAD1&lang=en), Project** – 20-hour project component of a 3-ECTS course (classes + project) in Polish, 2 group for first-cycle (part-time) studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
+* **[_Engineering graphics and CAD_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&kod=N1Bud1%3EGICAD1&lang=en), Project** – 20-hour project component of a 3-ECTS course (classes + project) in Polish, 2 groups for first-cycle (part-time) studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
 
 * **[_Engineering graphics and CAD_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&kod=N1Bud1%3EGICAD1&lang=en), Classes** – 10-hour classes component of a 3-ECTS course (classes + project) in Polish, 1 group for first-cycle (part-time) studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
 
 #### AY 2024/2025 (260 teaching hours)
-* **[_Computational Mechanics_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&prz_kod=S2Bud1-KB%3EMK&callback=g_9a0c80f0&lang=en), Laboratory** – 30-hour laboratory component of a 3-ECTS course (lectury + laboratory) in Polish, 1 group for second-cycle (full-time) studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
+* **[_Computational Mechanics_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&prz_kod=S2Bud1-KB%3EMK&callback=g_9a0c80f0&lang=en), Laboratory** – 30-hour laboratory component of a 3-ECTS course (lecture + laboratory) in Polish, 1 group for second-cycle (full-time) studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
 
-* **[_Theory of structures_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&kod=S1Bud1%3ETK&lang=en), Project** – 30-hour project component of a 3-ECTS course (lectury + project) in Polish, 1 group for first-cycle studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
+* **[_Theory of structures_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&kod=S1Bud1%3ETK&lang=en), Project** – 30-hour project component of a 3-ECTS course (lecture + project) in Polish, 1 group for first-cycle studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
 
-* **[_Numerical methods_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&prz_kod=S1Bud1%3EMO&callback=g_faa662d9&lang=en), Laboratory** – 30-hour laboratory component of a 3-ECTS course (lectury + laboratory) in Polish, 3 groups for first-cycle studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
+* **[_Numerical methods_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&prz_kod=S1Bud1%3EMO&callback=g_faa662d9&lang=en), Laboratory** – 30-hour laboratory component of a 3-ECTS course (lecture + laboratory) in Polish, 3 groups for first-cycle studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
 
 * **[_Engineering graphics and CAD_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&kod=S1Bud1%3EGICAD1&lang=en), Project** – 10-hour project component of a 3-ECTS course (classes + project) in Polish, 6 group for first-cycle (full-time) studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
 
-* **[_Engineering graphics and CAD_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&kod=N1Bud1%3EGICAD1&lang=en), Project** – 20-hour project component of a 3-ECTS course (classes + project) in Polish, 2 group for first-cycle (part-time) studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
+* **[_Engineering graphics and CAD_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&kod=N1Bud1%3EGICAD1&lang=en), Project** – 20-hour project component of a 3-ECTS course (classes + project) in Polish, 2 groups for first-cycle (part-time) studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
 
 * **[_Engineering graphics and CAD_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&kod=N1Bud1%3EGICAD1&lang=en), Classes** – 10-hour classes component of a 3-ECTS course (classes + project) in Polish, 1 group for first-cycle (part-time) studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
 
@@ -262,7 +262,7 @@ Courses: Computational Mechanics, Computer aided design, Numerical methods, Theo
 
 * **[_Computational Mechanics_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&prz_kod=N2Bud1-KB%3EMK&callback=g_9a0c80f0&lang=en), Laboratory** – 18-hour laboratory component of a 4-ECTS course (lecture + laboratory) in Polish, 1 group for second-cycle (part-time) studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
 
-* **[_Numerical methods_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&prz_kod=S1Bud1%3EMO&callback=g_faa662d9&lang=en), Laboratory** – 30-hour laboratory component of a 3-ECTS course (lectury + laboratory) in Polish, 2 groups for first-cycle (full-time) studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
+* **[_Numerical methods_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&prz_kod=S1Bud1%3EMO&callback=g_faa662d9&lang=en), Laboratory** – 30-hour laboratory component of a 3-ECTS course (lecture + laboratory) in Polish, 2 groups for first-cycle (full-time) studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
 
 * **[_Engineering graphics and CAD_](https://usosweb.put.poznan.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FpokazPrzedmiot&prz_kod=N1Bud1%3EGICAD2&callback=g_e187be04&lang=en), Laboratory** – 20-hour of a 2-ECTS laboratory course in Polish, 1 group for first-cycle (part-time) studies in Civil Engineering. Faculty of Civil and Transport Engineering, Poznan University of Technology, Poland
 
