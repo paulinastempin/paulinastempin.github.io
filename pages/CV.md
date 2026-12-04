@@ -114,7 +114,7 @@ document.addEventListener("DOMContentLoaded", function () {
         totalIF.toFixed(3) +
         "; Polish Ministry points = " +
         totalPoints +
-        "; H-index = 6; citations = 169 (133 without self-citations) according to Scopus database as of November 09, 2026.";
+        "; H-index = 6; citations = 169 (133 without self-citations) according to Scopus database as of December 04, 2026.";
     }
   });
 });
